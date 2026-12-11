@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto de Natal 2026</title>
+
+    <link rel="shortcut icon" href="assets/favicon-crefaz.ico" type="image/x-icon">
+</head>
+
+<!-- Global styles -->
+<style>
+    :root {
+        --azul-escuro: #0d2041;
+        --azul-crefaz: #163056;
+        --azul-suave: #f2f4fb;
+        --laranja-crefaz: #ef6b22;
+        --laranja-escuro: #b14008;
+        --laranja-suave: #F9EFE5;
+        --text-footer: #b6cceb;
+        --cinza: #d9e0e4;
+        --cinza-suave: #edf2f4;
+        --cinza-claro: #fafdff;
+
+        --verde-success: #eaf8ef;
+        --text-success: #1d6b3b;
+    }
+
+    @font-face {
+        font-family: 'Anteb';
+        src: url('https://site.crefaz.com.br/parcerias/fonts/Anteb-Regular.otf') format('opentype');
+        font-weight: normal;
+        font-style: normal;
+    }
+
+    @font-face {
+        font-family: 'Anteb';
+        src: url('https://site.crefaz.com.br/parcerias/fonts/Anteb-ExtraBold.otf') format('opentype');
+        font-weight: bold;
+        font-style: normal;
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        scroll-behavior: smooth;
+        font-family: 'Anteb', sans-serif;
+        overflow-x: hidden;
+    }
+
+
+    .input-success {
+        border: 2px solid #22c55e !important;
+    }
+
+    .input-error {
+        border: 2px solid #ef4444 !important;
+    }
+
+    .error-label {
+        color: #ef4444;
+        font-size: 11px;
+        margin-top: 4px;
+        font-weight: 600;
+        display: none;
+    }
+
+    ::selection {
+        background: #4dbeffbb;
+        color: #ffffff;
+    }
+
+    strong {
+        font-weight: 800;
+    }
+</style>
+
+<body>
+
+    <!-- header -->
+    <section class="top">
+        <style>
+            .top {
+                width: 100%;
+            }
+
+            #atention {
+                display: block;
+                background: var(--laranja-crefaz);
+                padding: 10px;
+                text-align: center;
+                font-size: 14px;
+                width: 100%;
+                transition: all 0.3s ease;
+            }
+
+            #atention p {
+                font-family: 'Anteb', sans-serif;
+                color: #ffffff;
+                margin: 0;
+                padding: 0;
+            }
+
+            .header {
+                width: 100%;
+                background: var(--azul-crefaz);
+            }
+
+            .logo-topo {
+                display: block;
+                width: 350px;
+                padding: 25px 0;
+                margin: 0 auto;
+                fill: #fff;
+            }
+
+            @media (max-width: 767px) {
+
+                .header {
+                    width: 100%;
+                }
+
+                .logo-topo {
+                    width: 300px;
+                    padding: 30px 0;
+                }
+
+                #atention {
+                    padding: 10px 40px;
+                    font-size: 14px;
+                }
+            }
+        </style>
+        <div id="atention">
+            <p><strong>ATENÇÃO!</strong> A Crefaz não cobra nenhum valor antecipado para liberação de crédito.</p>
+        </div>
+        <div class="header">
+            <svg class="logo-topo" id="Camada_1" data-name="Camada 1" xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 1718.22 151.3" alt="Crefaz | Credito pra quem faz" title="Crefaz | Credito pra quem faz">
+                <path
+                    d="M560.59,29.68v21.78l-4.89,4.33-8.16,7.23-45.98,40.76-3.34,2.96c5.01.81,10.13,1.3,15.33,1.47,1.33.05,2.66.07,4,.07s2.67-.02,4-.07c9.71-.31,19.13-1.77,28.14-4.24,3.71-1.01,7.34-2.2,10.9-3.54v21.39c-12.65,4.03-26.07,6.34-39.99,6.63h-6.09c-12.09-.25-23.81-2.03-34.98-5.13-1.63-.45-3.25-.93-4.86-1.44v-21.38h0s5.11-4.54,5.11-4.54l8.1-7.18,46.37-41.11,3.17-2.81c-5.11-.84-10.34-1.37-15.65-1.55-.71-.09-1.42-.16-2.14-.2-.69-.05-1.39-.07-2.09-.07s-1.39.02-2.08.07c-.72.05-1.44.11-2.15.2-9.83.34-19.36,1.84-28.46,4.38-3.46.96-6.86,2.08-10.18,3.33v-21.38c10.88-3.45,22.33-5.63,34.17-6.35,2.88-.17,5.78-.27,8.71-.27s5.82.09,8.7.27c10.27.62,20.25,2.34,29.81,5.04,1.52.43,3.02.88,4.52,1.36ZM461.42,56.96c1.75,4.58,2.88,9.47,3.28,14.57v56.92h-20.31v-10.83c-7.6,5.91-16.85,9.79-26.95,10.83-1.81.19-3.64.28-5.51.28s-3.7-.1-5.51-.28c-1.53-.16-3.05-.38-4.54-.68-6.82-1.3-13.17-3.92-18.79-7.58-5.43-3.53-10.17-8.03-13.98-13.26-2.19-3-4.07-6.23-5.59-9.67-2.92-6.56-4.54-13.83-4.54-21.47,0-.1,0-.19,0-.28.03-7.67,1.7-14.95,4.68-21.52,1.55-3.41,3.44-6.64,5.65-9.62.32-.43.64-.86.97-1.28,3.59-4.58,7.93-8.54,12.82-11.72,5.62-3.65,11.97-6.26,18.79-7.57,3.24-.63,6.6-.95,10.03-.95,12.23,0,23.5,4.15,32.46,11.12,2.26,1.76,4.38,3.7,6.33,5.8,1,1.07,1.95,2.18,2.85,3.33,3.27,4.16,5.94,8.83,7.85,13.86ZM443.58,83.13c.46-1.99.73-4.05.81-6.17.02-.39.02-.78.02-1.17s0-.78-.02-1.17c-.07-2.14-.36-4.22-.82-6.23-1.61-6.87-5.39-12.9-10.58-17.33-5.67-4.83-13.02-7.75-21.05-7.75-.62,0-1.23.02-1.84.05-7.17.4-13.72,3.13-18.9,7.44-7.1,5.9-11.66,14.78-11.74,24.71,0,.1,0,.19,0,.28,0,10.04,4.56,19.01,11.71,24.97,5.18,4.31,11.72,7.05,18.89,7.45.62.04,1.25.06,1.88.06,8.05,0,15.43-2.93,21.1-7.79,5.19-4.43,8.96-10.48,10.55-17.36ZM364.05,38.18c-7.76-7.8-17.94-13.2-29.32-14.97-1.13-.18-2.29-.32-3.45-.42-1.57-.14-3.17-.21-4.77-.21s-3.2.07-4.77.21c-6.43.58-12.53,2.3-18.09,4.97-7.47,3.58-13.96,8.86-18.99,15.35-.45.58-.89,1.17-1.32,1.77v83.58h20.31v-29.86h0v-7.75h31.09v-20.31h-31.09v-18.08c5.41-5.36,12.7-8.84,20.79-9.35.69-.05,1.38-.07,2.08-.07s1.4.02,2.09.07c2.1.13,4.16.47,6.13.98,5.72,1.5,10.82,4.5,14.86,8.57l7.39-7.39,2.16-2.16,4.91-4.91ZM275.18,62.51c-.49-1.93-1.08-3.82-1.78-5.66-1.87-4.99-4.49-9.62-7.7-13.76-8.77-11.31-22.02-18.97-37.09-20.31-1.57-.14-3.17-.21-4.77-.21s-3.2.07-4.77.21c-15.07,1.34-28.32,9-37.09,20.31-.29.38-.59.76-.86,1.15-2.2,2.99-4.09,6.23-5.62,9.65-2.36,5.26-3.88,10.98-4.4,16.98-.14,1.52-.2,3.07-.2,4.63,0,5.39.81,10.59,2.3,15.49.64,2.1,1.41,4.14,2.3,6.12,1.53,3.42,3.42,6.66,5.62,9.65,9.63,13.15,25.18,21.68,42.72,21.68,8.07,0,15.73-1.81,22.58-5.04l-3.15-9.6-3.31-10.09c-4.75,2.72-10.25,4.28-16.11,4.28-12.36,0-23.11-6.91-28.6-17.07-2.48-4.58-3.88-9.83-3.88-15.41,0-1.6.11-3.17.34-4.7,2.18-15.04,14.66-26.74,30.06-27.71.69-.05,1.38-.07,2.08-.07s1.4.02,2.09.07c15.32.97,27.75,12.57,30.02,27.5l-33.85.11,6.51,20.1,23.93-.08,11.48-.04,9.38-.03h1.18c.21-.71.41-1.43.59-2.15,1.05-4.16,1.61-8.51,1.61-13,0-1.68-.08-3.35-.23-4.99-.25-2.74-.72-5.42-1.38-8.01ZM175.93,38.18c-8.54-8.59-20-14.26-32.76-15.4-1.57-.14-3.17-.21-4.77-.21s-3.2.07-4.77.21c-6.43.58-12.53,2.3-18.09,4.97-7.47,3.58-13.96,8.86-18.99,15.35-.3.38-.59.76-.87,1.16-.15.2-.3.41-.45.61v83.58h20.31v-29.86h0v-46.14c5.41-5.36,12.69-8.84,20.79-9.35.69-.05,1.38-.07,2.08-.07s1.4.02,2.09.07c8.19.52,15.56,4.07,20.98,9.55l7.39-7.39,2.16-2.16,4.91-4.91ZM76.07,98.31c-5.89,5.98-14.08,9.68-23.13,9.68s-16.99-3.59-22.86-9.41c-5.94-5.88-9.62-14.05-9.62-23.07s3.7-17.24,9.68-23.13c5.4-5.33,12.66-8.78,20.72-9.29.69-.05,1.38-.07,2.08-.07s1.4.02,2.09.07c8.19.52,15.56,4.07,20.98,9.55l7.39-7.39,2.16-2.16,4.91-4.91c-8.54-8.59-20-14.26-32.76-15.4-1.57-.14-3.17-.21-4.77-.21s-3.2.07-4.77.21c-12.63,1.13-23.99,6.69-32.5,15.13-1.64,1.62-3.17,3.35-4.59,5.18C4.14,52.05,0,63.3,0,75.51c0,14.68,5.97,27.95,15.61,37.54,9.57,9.52,22.77,15.4,37.33,15.4s28-5.99,37.59-15.67l-7.08-7.08-7.39-7.39ZM822.76,82.39c0,3.68.38,7.2,2.71,12.13,1.14,2.49,2.65,4.66,4.49,6.5,3.68,3.74,10.78,6.66,19.82,6.66,6.45,0,12.24-.87,17.33-2.65.7-.27,1.08-.81,1.08-1.52l-1.52-9.7c-.33-.7-.87-1.08-1.57-1.08-4.66,1.25-8.99,1.9-13,1.9s-7.69-1.08-10.67-3.2c-2.98-2.11-4.49-5.52-4.49-10.34v-18.41c0-4.82,1.52-8.29,4.49-10.4,2.98-2.11,6.5-3.14,10.67-3.14s8.34.65,13,1.9c.76-.05,1.3-.43,1.57-1.14l1.52-9.64c0-.7-.38-1.25-1.08-1.52-5.14-1.79-10.89-2.71-17.33-2.71-8.94,0-16.14,2.98-19.82,6.66-1.84,1.84-3.36,4.01-4.49,6.5-2.33,4.98-2.71,8.45-2.71,12.13v21.07ZM907.06,64.9c.81,0,1.25-.49,1.19-1.46v-9.32c0-.76-.43-1.3-1.35-1.68-2.06-.43-4.44-.65-7.2-.65-3.85,0-7.47.33-10.89.92-6.93,1.3-10.72,3.09-10.72,4.39v47.71c0,1.25.97,2,2,2h10.29c1.08,0,2-.87,2-2v-38.13l.54-.6c.65-.7,3.9-1.73,8.45-1.73,1.95,0,3.85.16,5.69.54ZM959.36,74.21c0-3.09-.16-5.96-2-10.51-.92-2.22-2.17-4.17-3.74-5.85-3.09-3.3-9.42-6.07-17.38-6.07s-14.13,2.87-17.11,6.12c-1.46,1.62-2.65,3.57-3.52,5.85-.92,2.33-1.46,4.22-1.62,5.74-.22,1.52-.33,3.09-.33,4.71v8.29c0,8.72,2.27,15.11,6.77,19.12,4.49,4.06,10.56,6.07,18.2,6.07,7.69.06,13.05-.38,16.09-1.3.7-.27,1.03-.76,1.03-1.46l-1.46-9.53c-.33-.65-.87-.97-1.57-.97-3.74.49-7.15.76-10.18.76-5.15,0-8.83-.6-10.94-1.79-2.17-1.19-3.3-3.63-3.47-7.31v-.43h29.25c1.08,0,2-.87,2-2v-9.42ZM928,73.67c0-4.28,1.46-7.2,3.68-8.23,2.17-1.03,3.14-1.08,4.93-1.08,5.63,0,8.45,3.09,8.45,9.31h-17.06ZM949.39,33.59c0-1.14-.87-1.84-1.89-1.84h-9.42c-.97-.05-1.73.6-2.22,1.84l-4.77,11.43c0,1.19.65,1.79,1.9,1.79h6.88c.7,0,1.52-.6,2.33-1.79l7.2-11.43ZM1013.33,38.96c0-1.14-.97-2-2-2h-10.29c-1.03,0-2,.87-2,2v15.6c-3.3-1.84-7.31-2.76-11.97-2.76s-8.88,1.63-13.11,5.31c-4.22,3.74-6.99,10.94-6.99,20.53,0,10.94,1.95,18.68,5.9,23.23,3.9,4.55,9.53,6.82,16.95,6.82,4.22,0,9.21-.49,14.95-1.46,5.69-.92,8.56-2,8.56-3.2V38.96ZM997.73,94.31c-1.68.43-4.66.87-6.45.87-2.6,0-4.82-.65-6.72-2-1.89-1.35-2.87-3.52-3.03-6.55l-.27-7.2c.06-2.22.11-4.44.27-6.66.27-5.58,3.52-8.39,9.75-8.39,2.06-.06,4.66.38,7.75,1.3v28.27l-1.3.38ZM1030.86,48.49c5.14,0,7.74-2.27,7.74-6.88s-2.6-6.99-7.74-6.99-7.53,2.33-7.53,6.99,2.49,6.88,7.53,6.88ZM1038.06,54.66c0-1.14-.97-1.95-2-1.95h-10.29c-1.03,0-2,.81-2,1.95v50.15c0,1.25.97,2,2,2h10.29c1.08,0,2-.87,2-2v-50.15ZM1076.65,107.14c1.35-.22,2-.92,2-2.11v-8.07c0-1.08-.87-2-2-2-.05,0-.54.06-1.41.11-.92.05-1.41.11-1.57.11-4.49,0-6.77-2.38-6.77-7.09v-22.86h8.67c1.14,0,2-.97,2-2v-8.56c0-1.03-.87-1.95-2-1.95h-8.67v-13.76c0-1.25-.97-2-2-2h-8.67c-1.03,0-1.73.7-2.11,2.11l-1.52,6.99v6.66h-5.47c-1.14,0-1.95.92-1.95,1.95v8.56c0,1.03.81,2,1.95,2h5.47v23.07c-.05,12.94,5.85,19.39,17.6,19.39,1.36,0,3.47-.16,6.45-.54ZM1086.27,83.2c0,16.3,7.47,24.48,22.42,24.53,14.95,0,22.42-8.18,22.42-24.53v-6.88c0-16.36-7.47-24.53-22.42-24.53s-22.42,8.18-22.42,24.53v6.88ZM1102.95,92.9c-1.57-1.52-2.33-3.52-2.33-6.07v-14.19c0-4.98,3.52-8.29,8.12-8.29s8.07,3.25,8.07,8.29v14.19c0,2.55-.76,4.55-2.33,6.07-1.57,1.52-3.47,2.27-5.74,2.27s-4.22-.76-5.8-2.27ZM1160.47,121.66c0,1.14.54,1.68,1.62,1.68h5.47c1.08,0,1.62-.54,1.62-1.68v-16.73c4.28,1.68,9.53,2.55,15.65,2.55,4.93,0,9.42-1.89,13.59-5.85,4.17-3.9,6.93-11.37,6.93-20.96,0-19.12-7.37-28.65-22.1-28.65-3.25,0-6.72.22-10.4.65-7.37.92-12.4,2.17-12.4,3.03v65.96ZM1171.2,61.54c1.35-.22,3.03-.43,5.15-.7,2.06-.27,3.85-.38,5.31-.38,5.42,0,9.48,1.95,11.48,4.28.97,1.14,1.73,2.71,2.33,4.66.54,1.95.87,3.63.97,5.09.11,1.46.16,3.3.16,5.58,0,5.47-.49,9.04-2.33,12.94-1.84,3.9-6.12,6.07-12.62,6.07-2.98,0-7.15-.76-12.46-2.22v-34.82l2-.49ZM1242.93,61.11c.65,0,.97-.38.97-1.19v-5.69c0-.65-.38-1.08-1.08-1.3-2.11-.6-4.77-.92-8.02-.92s-6.07.22-8.94.7c-5.74.97-9.1,2.49-9.1,3.52v48.9c-.06,1.14.49,1.68,1.62,1.68h5.47c1.08,0,1.62-.54,1.62-1.68v-41.92l.33-.76c.65-.87,4.33-2,10.67-2,1.9,0,4.06.22,6.45.65ZM1257.37,61.65c4.87-.81,8.23-1.25,10.07-1.19,10.67,0,15.98,4.39,15.98,13.22v.97h-14.52c-11.97,0-17.98,5.52-17.98,16.63s6.93,16.19,20.74,16.19c5.25,0,9.97-.81,14.24-2.49,4.28-1.68,6.39-3.52,6.39-5.58v-26.65c0-13.59-8.29-20.74-21.99-20.74-5.31,0-10.07.43-14.3,1.35-.6.22-.87.6-.87,1.19l.87,6.23c.06.6.54.87,1.36.87ZM1283.42,93.6c0,1.84-1.19,3.25-3.57,4.17-2.44.92-5.09,1.41-8.07,1.41-4.01,0-6.99-.54-8.99-1.57-2-1.03-2.98-3.19-2.98-6.44,0-3.85,1.57-6.23,4.6-7.15,1.52-.49,2.87-.76,4.01-.87,1.14-.11,2.65-.16,4.55-.16h10.45v10.61ZM1366.78,55.69c0-.43-1.14-.92-3.41-1.52-2.33-.54-5.31-1.03-8.99-1.52-3.74-.43-7.2-.65-10.45-.65-14.68.06-22.04,9.59-22.04,28.65,0,9.59,2.71,17.06,6.93,20.96,4.22,3.95,8.67,5.85,13.59,5.85,6.12,0,11.32-.87,15.6-2.55v16.73c0,1.14.54,1.68,1.68,1.68h5.47c1.08,0,1.62-.54,1.62-1.68V55.69ZM1355.95,97.39c-1.41.38-3.14.7-5.2,1.08-2.11.38-3.79.6-5.15.6-6.5,0-10.72-2.17-12.56-6.07-1.84-3.9-2.38-7.47-2.38-12.94,0-2.27.05-4.12.16-5.58.11-1.46.43-3.14.98-5.09.54-1.95,1.3-3.52,2.33-4.66,2-2.33,6.01-4.28,11.48-4.28,3.3,0,7.47.54,12.4,1.57v34.82l-2.06.54ZM1413.55,97.93c-2.44.38-7.69,1.14-10.29,1.14-10.13,0-15.22-4.44-15.22-13.32v-31.41c0-1.08-.54-1.62-1.68-1.62h-5.42c-1.14-.05-1.68.49-1.68,1.62v28.65c0,8.77,1.9,15.06,5.63,18.79,3.74,3.79,9.53,5.69,17.44,5.69,3.63,0,8.23-.43,13.81-1.25,5.52-.81,8.29-1.68,8.29-2.49v-49.39c0-1.08-.54-1.62-1.68-1.62h-5.42c-1.14-.05-1.68.49-1.68,1.62v43.16l-2.11.43ZM1473.75,98.15c-3.85.6-6.61.87-8.29.92-3.74,0-6.55-.11-8.56-.38-2-.22-3.95-.76-5.85-1.63-3.9-1.68-5.36-5.14-5.79-11.21v-1.35h33.85c1.08.05,1.62-.49,1.62-1.62v-7.47c0-3.09-.22-5.9-1.95-10.72-.92-2.38-2.11-4.44-3.63-6.17-3.03-3.47-9.04-6.5-17.06-6.5-7.2,0-12.94,2.82-15.92,6.28-1.46,1.73-2.71,3.74-3.63,5.96-1.9,4.55-2.17,7.53-2.17,10.51v8.12c0,16.41,8.18,24.59,24.53,24.59,6.01.06,10.72-.38,14.19-1.3.6-.27.87-.65.87-1.25l-.87-5.85c-.05-.6-.54-.92-1.35-.92ZM1445.16,76.11c0-10.45,4.5-15.65,13.54-15.65,2.55,0,4.6.43,7.85,2.17,3.25,1.79,5.42,6.55,5.42,13.49h-26.81ZM1524.1,105.14c0,1.14.54,1.68,1.68,1.68h5.42c1.14,0,1.68-.54,1.68-1.68v-25.62c0-7.26-.27-11.97-.87-14.08,4.12-3.3,7.74-4.98,10.83-4.98,4.06,0,7.15.92,9.26,2.82,2.06,1.9,3.09,5.31,3.09,10.18v31.68c-.05,1.14.49,1.68,1.62,1.68h5.47c1.08,0,1.62-.54,1.62-1.68v-31.25c0-8.18-1.68-13.86-4.98-17.06-3.3-3.19-8.07-4.82-14.3-4.82-7.31,0-12.67,2.17-16.08,6.45-1.9-1.9-4.01-3.36-6.23-4.39-2.27-.97-4.17-1.57-5.74-1.79-1.57-.16-3.68-.27-6.34-.27-2.44,0-5.96.43-10.56,1.35-4.6.92-6.93,1.68-6.93,2.33v49.45c-.06,1.14.49,1.68,1.62,1.68h5.47c1.08,0,1.62-.54,1.62-1.68v-43.11l1.9-.49c1.35-.22,2.87-.43,4.66-.7,1.79-.27,3.14-.38,4.12-.38,4.39,0,7.47.92,9.26,2.76,1.79,1.89,2.71,5.42,2.71,10.56v31.36ZM1622.24,40.69c.81,0,1.25-.38,1.19-1.19v-9.31c0-.76-.27-1.19-.87-1.35-3.41-.6-5.96-.87-7.58-.87-5.04,0-9.21,1.52-12.57,4.6-3.36,3.09-5.04,7.26-5.04,12.57v7.58h-5.47c-1.14,0-1.95.92-1.95,1.95v8.56c0,1.03.81,2,1.95,2h5.47v39.59c0,1.25.97,2,2,2h10.29c1.03,0,2-.87,2-2v-39.59h8.67c1.14,0,2-.97,2-2v-8.56c0-1.03-.87-1.95-2-1.95h-8.67v-3.25c0-6.01,2.49-8.99,7.53-8.99,1.35,0,2.38.06,3.03.22ZM1634.08,65.76c4.17-.97,7.91-1.46,11.32-1.41,6.93,0,9.96,2.17,9.96,8.39v.7h-8.5c-5.9,0-10.56,1.25-13.97,3.79-3.41,2.55-5.15,7.2-5.15,13.92s2.38,11.43,6.77,13.65c4.33,2.22,8.56,2.87,14.79,2.87,3.63,0,8.07-.49,13.38-1.52,5.25-.97,7.91-2.06,7.91-3.25v-29.46c0-14.24-8.23-21.66-22.31-21.66-6.45,0-11.86.7-16.3,2.11-.7.38-1.08.97-1.08,1.68l1.63,9.21c.32.65.87.97,1.57.97ZM1656.28,93.17c0,1.79-2.44,2.65-7.26,2.65s-6.99-1.35-6.99-5.74c.06-3.57,3.25-5.36,9.59-5.36h4.66v8.45ZM1717.78,65.76c.27-.38.43-.92.43-1.63v-9.48c0-1.03-.87-1.95-2-1.95h-36.02c-1.25,0-2,.92-2,1.95v8.56c0,1.03.87,2,2,2h21.39l-22.96,28.27c-.27.38-.43.87-.43,1.46v9.86c0,1.03.87,2,2,2h36.02c1.25,0,2-.97,2-2v-8.56c0-1.03-.87-1.95-2-1.95h-21.61l23.18-28.54ZM695.87,150.65V.65c0-.36-.29-.65-.65-.65s-.65.29-.65.65v150c0,.36.29.65.65.65s.65-.29.65-.65Z" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- hero -->
+    <section id="hero">
+        <style>
+            #hero {
+                font-family: 'Anteb', sans-serif;
+                margin: 0;
+                background: var(--azul-escuro) url(assets/background-natal.jpg) no-repeat center center/cover;
+                overflow: hidden;
+                padding: 100px 0;
+                position: relative;
+            }
+
+            #hero .container {
+                display: grid;
+                gap: 30px;
+                max-width: 1000px;
+                align-items: center;
+                margin: 0 auto;
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .form-container {
+                z-index: 5;
+                position: relative;
+                padding: 0 25px;
+            }
+
+            .form {
+                background: var(--laranja-suave);
+                padding: 15px;
+                display: block;
+            }
+
+            .form-box {
+                font-family: 'Anteb', sans-serif;
+                text-align: center;
+                border-radius: 20px;
+                padding: 20px 20px 220px;
+                height: fit-content;
+                border: 3px solid var(--laranja-escuro);
+                background: var(--laranja-suave);
+                display: block;
+                margin: 0;
+            }
+
+            .letter-front {
+                position: absolute;
+                bottom: -15px;
+                width: 100%;
+                left: 0;
+                z-index: 1;
+            }
+
+            .letter-back {
+                position: absolute;
+                bottom: 0px;
+                z-index: -1;
+                width: 100%;
+                left: 0;
+            }
+
+            .back {
+                fill: var(--laranja-escuro);
+            }
+
+            .front {
+                fill: var(--laranja-crefaz);
+            }
+
+            h1 {
+                font-size: 28px;
+                color: var(--azul-crefaz);
+                font-weight: 600;
+                line-height: 1.2;
+                text-align: center;
+                letter-spacing: -3%;
+                margin: 0 0 20px 0;
+            }
+
+            .secundary-content {
+                display: flex;
+                align-items: end;
+                height: 100%;
+                position: relative;
+                z-index: 1;
+            }
+
+            .hamper {
+                position: relative;
+                pointer-events: none;
+            }
+
+            .hamper img {
+                width: 100%;
+            }
+
+            .bright {
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                background: #2157b5;
+                opacity: 0.5;
+                top: 0;
+                border-radius: 9999px;
+                filter: blur(100px);
+            }
+
+            .selo {
+                position: absolute;
+                bottom: 0px;
+                right: 30px;
+                fill: var(--azul-crefaz);
+                width: 220px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                line-height: 1;
+            }
+
+            .selo h2 {
+                position: absolute;
+                font-size: 35px;
+                color: #fff;
+                margin: 0;
+                font-weight: 400;
+                letter-spacing: -1px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+            }
+
+            /* FORMULARIO */
+
+
+            .checkbox {
+                display: flex;
+                font-size: 14px;
+                align-items: center;
+                color: var(--azul-crefaz);
+            }
+
+            .checkbox a {
+                color: var(--laranja-crefaz);
+                text-decoration: none;
+            }
+
+            .form-box .checkbox input {
+                margin-right: 8px;
+            }
+
+            .form-group {
+                position: relative;
+                margin-bottom: 20px;
+            }
+
+            .form-group input {
+                width: 100%;
+                padding: 14px 12px;
+                font-family: 'Anteb', sans-serif;
+                font-size: 16px;
+                background: var(--laranja-suave);
+                color: var(--azul-crefaz);
+                border: none;
+                border-bottom: 2px dashed var(--laranja-escuro);
+                outline: none;
+            }
+
+            .form-group input:focus {
+                border: 2px dashed var(--laranja-escuro);
+                background: var(--laranja-suave);
+                border-radius: 8px;
+            }
+
+            .form-group label {
+                position: absolute;
+                left: 0px;
+                top: 14px;
+                color: var(--laranja-escuro);
+                font-size: 16px;
+                pointer-events: none;
+                transition: 0.2s ease;
+                -webkit-transition: 0.2s ease;
+            }
+
+            .form-group input:focus+label,
+            .form-group input:not(:placeholder-shown)+label {
+                top: -8px;
+                left: 10px;
+                background: var(--laranja-suave);
+                padding: 0 6px;
+                font-size: 14px;
+            }
+
+            .form-button {
+                width: 200px;
+                padding: 12px 16px;
+                background: var(--azul-crefaz);
+                color: #fff;
+                border: none;
+                border-radius: 8px;
+                font-size: 18px;
+                cursor: pointer;
+                font-family: 'Anteb', sans-serif;
+                margin-top: 20px;
+            }
+
+            .form-button:hover {
+                background: var(--laranja-crefaz);
+            }
+
+            #successMsg {
+                display: none;
+                margin: 12px 0px 0px;
+                color: var(--azul-crefaz);
+                font-size: 16px;
+                font-weight: 400;
+                text-align: center;
+                letter-spacing: -0.2px;
+            }
+
+            @media (max-width: 767px) {
+
+                .form-box {
+                    padding: 20px;
+                }
+
+                .form-group label,
+                .form-group input {
+                    font-size: 18px;
+                }
+
+            }
+
+            /* FIM FORMULARIO */
+
+            /*------------------------------------------*/
+            /*----------------Responsivo----------------*/
+            /*------------------------------------------*/
+
+            @media (max-width: 767px) {
+
+                #hero {
+                    padding: 40px 0;
+                }
+
+                h1 {
+                    font-size: 33px;
+                    line-height: 1.1;
+                    text-align: center;
+                    margin: 0 0 15px 0;
+                }
+
+                #hero .container {
+                    grid-template-columns: 1fr;
+                    padding: 0 30px;
+                }
+
+                .form-box {
+                    padding: 20px;
+                }
+
+                .form-group label,
+                .form-group input {
+                    font-size: 18px;
+                }
+
+                .linha-pascoa-2 svg {
+                    display: none;
+                }
+
+                .selo {
+                    bottom: 210px;
+                    right: -10px;
+                    width: 150px;
+                    align-items: center;
+                }
+
+                .selo h2 {
+                    font-size: 25px;
+                }
+
+            }
+        </style>
+        <div class="container">
+            <!-- Sessao 1 -->
+            <div class="form-container">
+                <div class="letter-back">
+
+                    <svg id="letter" data-name="letter" xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 2002.14 1582.68">
+                        <path class="front"
+                            d="M1999.11,586.28c-5.56-19.57-18.53-36.56-36.63-47.01L1051.69,13.41c-30.98-17.88-69.14-17.88-100.11,0L39.06,540.26C6.98,563.41.32,577.68.01,603.51c0,.68-.01,1.35-.01,1.98v933.88c0,13.72,6.39,25.96,16.36,33.89,0,0,0,.01.01.01,7.39,5.89,16.75,9.4,26.93,9.4h1915.55c10.18,0,19.54-3.51,26.92-9.4,9.98-7.93,16.37-20.17,16.37-33.9v-933.88c0-5.23-.53-12.3-3.03-19.22Z" />
+                        <path class="back"
+                            d="M1936.51,613.96c-5.2-18.3-17.32-34.18-34.24-43.95L1050.76,78.39c-28.96-16.72-64.64-16.72-93.6,0L104.05,570.94c-29.99,21.64-36.21,34.98-36.5,59.13,0,.64-.01,1.26-.01,1.85v873.09c0,12.83,5.97,24.27,15.29,31.68,0,0,0,.01.01.01,6.91,5.51,15.66,8.79,25.18,8.79h1790.86c9.52,0,18.26-3.28,25.17-8.79,9.33-7.41,15.3-18.86,15.3-31.69v-873.09c0-4.89-.5-11.5-2.83-17.97Z" />
+                    </svg>
+                </div>
+
+                <div class="form">
+                    <div class="form-box">
+                        <h1>Preencha o formulário e concorra a cestas de Natal da Crefaz! </h1>
+                        <form method="post" id="form-simulacao" target="hidden_iframe">
+
+                            <input type="hidden" name="submitted" value="true">
+                            <div class="form-group">
+                                <input type="text" id="nome" name="nome" placeholder=" " required>
+                                <label for="nome">Nome completo</label>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="text" id="cpf" name="cpf" placeholder="" maxlength="14" required="">
+                                <label for="cpf">CPF (000.000.000-00)</label>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="tel" id="celular" name="celular" maxlength="15" placeholder=" " required>
+                                <label for="celular">WhatsApp</label>
+                            </div>
+
+                            <!-- modal LGPD -->
+                            <div class="lgpd-checkbox-wrapper">
+
+                                <style>
+                                    .check-field {
+                                        display: flex;
+                                        flex-direction: column;
+                                        gap: 6px;
+                                        padding: 5px 0;
+                                    }
+
+                                    .check-custom {
+                                        display: flex;
+                                        align-items: center;
+                                        gap: 8px;
+                                        cursor: pointer;
+                                        font-size: 14px;
+                                        color: var(--laranja-escuro);
+                                    }
+
+                                    .check-custom input {
+                                        opacity: 0;
+                                        position: absolute;
+                                    }
+
+                                    .check-mark {
+                                        width: 18px;
+                                        height: 18px;
+                                        border: 2px solid #E4EBF3;
+                                        border-radius: 6px;
+                                        background: #fff;
+                                        position: relative;
+                                        transition: all 0.2s ease;
+                                        flex-shrink: 0;
+                                        margin-top: 2px;
+                                    }
+
+                                    .check-mark::after {
+                                        content: "";
+                                        position: absolute;
+                                        left: 4px;
+                                        top: 0px;
+                                        width: 5px;
+                                        height: 10px;
+                                        border: solid #fff;
+                                        border-width: 0 2px 2px 0;
+                                        transform: rotate(45deg) scale(0);
+                                        transition: all 0.2s ease;
+                                    }
+
+                                    .check-custom input:checked+.check-mark {
+                                        background: var(--laranja-crefaz);
+                                        border-color: var(--laranja-crefaz);
+                                    }
+
+                                    .check-custom input:checked+.check-mark::after {
+                                        transform: rotate(45deg) scale(1);
+                                    }
+
+                                    .check-custom:hover .check-mark {
+                                        border-color: var(--azul-crefaz);
+                                    }
+
+                                    .check-text {
+                                        padding: 5px 0 0 0;
+                                    }
+
+                                    .check-text a {
+                                        color: var(--azul-crefaz);
+                                        text-decoration: underline;
+                                    }
+
+                                    .field-error {
+                                        display: none;
+                                        font-size: 13px;
+                                        color: #dc2626;
+                                        margin: 0;
+                                    }
+
+                                    .check-mark.error {
+                                        border-color: #dc2626 !important;
+                                        background: #fff7f7;
+                                    }
+
+                                    .modal-overlay {
+                                        display: none;
+                                        position: fixed;
+                                        inset: 0;
+                                        background: rgba(0, 0, 0, 0.5);
+                                        z-index: 9999;
+                                        align-items: center;
+                                        justify-content: center;
+                                        padding: 20px;
+                                    }
+
+                                    .modal-overlay.show {
+                                        display: flex;
+                                    }
+
+                                    .modal-box {
+                                        width: 100%;
+                                        max-width: 560px;
+                                        background: #fff;
+                                        border-radius: 16px;
+                                        overflow: hidden;
+                                        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+                                    }
+
+                                    .modal-header {
+                                        display: flex;
+                                        align-items: center;
+                                        justify-content: space-between;
+                                        padding: 18px 20px;
+                                        border-bottom: 1px solid #E4EBF3;
+                                    }
+
+                                    .modal-header h3 {
+                                        margin: 0;
+                                        color: #163056;
+                                        font-size: 22px;
+                                        font-weight: 700;
+                                    }
+
+                                    .modal-close {
+                                        background: transparent;
+                                        border: none;
+                                        font-size: 34px;
+                                        line-height: 1;
+                                        cursor: pointer;
+                                        color: #163056;
+                                        border-radius: 8px;
+                                        width: 40px;
+                                        height: 40px;
+                                    }
+
+                                    .modal-close:hover {
+                                        color: #EF6B22;
+                                        background: #f3f3f3;
+                                    }
+
+                                    .modal-content {
+                                        padding: 20px;
+                                        max-height: 50vh;
+                                        overflow-y: auto;
+                                        color: #163056;
+                                        font-size: 14px;
+                                        line-height: 1.5;
+                                    }
+
+                                    .modal-content h3 {
+                                        font-size: 20px;
+                                        letter-spacing: -0.3px;
+                                        line-height: 1.2;
+                                    }
+
+                                    .modal-content::-webkit-scrollbar {
+                                        width: 6px;
+                                    }
+
+                                    .modal-content::-webkit-scrollbar-thumb {
+                                        background: #d3dae2;
+                                        border-radius: 3px;
+                                    }
+
+                                    .modal-content::-webkit-scrollbar-track {
+                                        background: transparent;
+                                    }
+
+                                    .modal-content p {
+                                        margin: 0 0 12px 0;
+                                    }
+
+                                    .modal-actions {
+                                        display: flex;
+                                        justify-content: center;
+                                        gap: 12px;
+                                        padding: 20px;
+                                        border-top: 1px solid #E4EBF3;
+                                    }
+
+                                    .btn {
+                                        border: none;
+                                        border-radius: 10px;
+                                        padding: 12px 18px;
+                                        cursor: pointer;
+                                        font-size: 16px;
+                                    }
+
+                                    .btn-primary {
+                                        background: #163056;
+                                        color: #fff;
+                                        font-family: 'Anteb', sans-serif;
+                                    }
+
+                                    .btn-secondary {
+                                        background: #EF6B22;
+                                        color: #fff;
+                                        font-family: 'Anteb', sans-serif;
+                                    }
+
+                                    .btn-secondary:hover {
+                                        filter: brightness(0.9);
+                                    }
+                                </style>
+
+                                <div class="check-field">
+                                    <label class="check-custom">
+                                        <input type="checkbox" id="lgpd" name="lgpd" required>
+                                        <span class="check-mark"></span>
+
+                                        <span class="check-text">
+                                            Eu aceito o
+                                            <a href="#" id="openRegulamento">regulamento</a>
+                                            e a
+                                            <a href="https://site.crefaz.com.br/politica-de-privacidade" target="_blank"
+                                                rel="noopener noreferrer">
+                                                Política de Privacidade
+                                            </a>
+                                        </span>
+                                    </label>
+
+                                    <p id="lgpdError" class="field-error">Você precisa aceitar os termos.</p>
+                                </div>
+
+                                <!-- MODAL -->
+                                <div class="modal-overlay" id="regulamentoModal" aria-hidden="true">
+                                    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+                                        <div class="modal-header">
+                                            <h3 id="modalTitle">Regulamento</h3>
+                                            <button type="button" class="modal-close" id="closeModal"
+                                                aria-label="Fechar modal">×</button>
+                                        </div>
+
+                                        <div class="modal-content">
+                                            <!-- <h3><strong>A&Ccedil;&Atilde;O DE RELACIONAMENTO CREFAZ (EVENTO PAIX&Atilde;O DE
+                                                    CRISTO)</strong></h3> -->
+                                            <p><strong>1. DISPOSI&Ccedil;&Otilde;ES INICIAIS</strong></p>
+                                            <p>A presente a&ccedil;&atilde;o de relacionamento &eacute; promovida pela
+                                                Crefaz Sociedade de Cr&eacute;dito ao Microempreendedor e &agrave;
+                                                Empresa de Pequeno Porte S.A. (&ldquo;Crefaz&rdquo;), no contexto de sua
+                                                participa&ccedil;&atilde;o institucional no evento &ldquo;Paix&atilde;o
+                                                de Cristo&rdquo;, realizado no espa&ccedil;o Ecogarden, em
+                                                Maring&aacute;/PR, tendo por finalidade fomentar intera&ccedil;&atilde;o
+                                                com os participantes presentes no local. A a&ccedil;&atilde;o possui
+                                                car&aacute;ter exclusivamente promocional e institucional, sendo
+                                                realizada de forma pontual no evento, sem qualquer
+                                                vincula&ccedil;&atilde;o &agrave; contrata&ccedil;&atilde;o de produtos,
+                                                servi&ccedil;os ou opera&ccedil;&otilde;es financeiras. A
+                                                participa&ccedil;&atilde;o &eacute; volunt&aacute;ria e implica a
+                                                aceita&ccedil;&atilde;o integral e irrestrita das
+                                                disposi&ccedil;&otilde;es constantes neste regulamento.</p>
+                                            <p><strong>2. PER&Iacute;ODO E ABRANG&Ecirc;NCIA</strong></p>
+                                            <p>A a&ccedil;&atilde;o ser&aacute; realizada exclusivamente durante o
+                                                evento &ldquo;Paix&atilde;o de Cristo&rdquo;, nos dias 1&ordm; e 3 de
+                                                abril de 2026, no local do evento. As inscri&ccedil;&otilde;es
+                                                estar&atilde;o dispon&iacute;veis at&eacute; &agrave;s 20h30 de cada um
+                                                dos dias, sendo desconsideradas participa&ccedil;&otilde;es realizadas
+                                                ap&oacute;s esse hor&aacute;rio. Cada data corresponde a uma
+                                                a&ccedil;&atilde;o independente, com apura&ccedil;&atilde;o e
+                                                premia&ccedil;&atilde;o pr&oacute;prias. A a&ccedil;&atilde;o &eacute;
+                                                restrita aos participantes presentes no evento, n&atilde;o se estendendo
+                                                a canais externos ou ao p&uacute;blico em geral.</p>
+                                            <p><strong>3. CONDI&Ccedil;&Otilde;ES DE
+                                                    PARTICIPA&Ccedil;&Atilde;O</strong></p>
+                                            <p>Poder&atilde;o participar pessoas f&iacute;sicas maiores de 18
+                                                (dezoito) anos, presentes no evento, mediante preenchimento de cadastro
+                                                na p&aacute;gina eletr&ocirc;nica disponibilizada pela Crefaz, por meio
+                                                do link: www.crefaz.com.br/pascoa. Para fins de
+                                                participa&ccedil;&atilde;o, ser&atilde;o solicitadas
+                                                informa&ccedil;&otilde;es b&aacute;sicas de identifica&ccedil;&atilde;o,
+                                                tais como nome completo, CPF e n&uacute;mero de WhatsApp. A
+                                                participa&ccedil;&atilde;o &eacute; inteiramente gratuita, n&atilde;o
+                                                estando condicionada &agrave; aquisi&ccedil;&atilde;o de bens,
+                                                contrata&ccedil;&atilde;o de servi&ccedil;os, realiza&ccedil;&atilde;o
+                                                de opera&ccedil;&otilde;es financeiras ou qualquer forma de
+                                                contrapresta&ccedil;&atilde;o. Cada participante poder&aacute; efetuar
+                                                uma &uacute;nica inscri&ccedil;&atilde;o por dia de evento, podendo
+                                                participar em ambos os dias, desde que realize novo cadastro na
+                                                respectiva data, ficando, contudo, limitado ao recebimento de apenas um
+                                                pr&ecirc;mio em toda a a&ccedil;&atilde;o. &Eacute; vedada a
+                                                utiliza&ccedil;&atilde;o de dados de terceiros,
+                                                informa&ccedil;&otilde;es inver&iacute;dicas ou a
+                                                realiza&ccedil;&atilde;o de m&uacute;ltiplos cadastros com a finalidade
+                                                de obten&ccedil;&atilde;o de vantagem indevida.</p>
+                                            <p><strong>4. MEC&Acirc;NICA DE APURA&Ccedil;&Atilde;O</strong></p>
+                                            <p>A apura&ccedil;&atilde;o ser&aacute; realizada separadamente em cada
+                                                dia do evento, &agrave;s 20h30, momento em que ser&aacute; encerrado o
+                                                per&iacute;odo de inscri&ccedil;&otilde;es e extra&iacute;da a base de
+                                                participantes v&aacute;lidos daquele dia. Em seguida, ser&aacute;
+                                                realizada a sele&ccedil;&atilde;o aleat&oacute;ria dos contemplados por
+                                                meio de ferramenta digital id&ocirc;nea, que assegure crit&eacute;rios
+                                                de imparcialidade e isonomia. Participar&atilde;o do sorteio de cada
+                                                data exclusivamente os participantes que tiverem realizado cadastro no
+                                                respectivo dia. Caso um participante seja contemplado no primeiro dia,
+                                                ficar&aacute; automaticamente ineleg&iacute;vel para
+                                                premia&ccedil;&atilde;o no segundo dia, ainda que tenha realizado nova
+                                                inscri&ccedil;&atilde;o.</p>
+                                            <p><strong>5. PREMIA&Ccedil;&Atilde;O</strong></p>
+                                            <p>Ser&atilde;o disponibilizadas aos participantes selecionados 30
+                                                (trinta) cestas de P&aacute;scoa, limitadas a uma cesta por
+                                                participante, distribu&iacute;das da seguinte forma: 10 (dez) cestas no
+                                                dia 01/04/2026 e 20 (vinte) cestas no dia 03/04/2026. As cestas
+                                                s&atilde;o compostas por produtos da marca Cacau Show, com valor
+                                                aproximado de R$ 230,00 (duzentos e trinta reais) cada, estando
+                                                previamente montadas e prontas para entrega ap&oacute;s o sorteio. O
+                                                pr&ecirc;mio &eacute; pessoal e intransfer&iacute;vel, n&atilde;o
+                                                podendo ser convertido em dinheiro, substitu&iacute;do por outro item ou
+                                                transferido a terceiros.</p>
+                                            <p><strong>6. COMUNICA&Ccedil;&Atilde;O E
+                                                    VALIDA&Ccedil;&Atilde;O</strong></p>
+                                            <p>Os nomes dos participantes contemplados ser&atilde;o divulgados no
+                                                tel&atilde;o principal do evento ao final de cada
+                                                apresenta&ccedil;&atilde;o, bem como poder&atilde;o ser contatados
+                                                posteriormente por meio do n&uacute;mero de WhatsApp informado no
+                                                cadastro. N&atilde;o &eacute; obrigat&oacute;ria a presen&ccedil;a do
+                                                participante no momento do sorteio para fins de valida&ccedil;&atilde;o
+                                                da premia&ccedil;&atilde;o. Para fins de valida&ccedil;&atilde;o,
+                                                poder&aacute; ser solicitada a confirma&ccedil;&atilde;o dos dados
+                                                informados e a apresenta&ccedil;&atilde;o de documento oficial com foto
+                                                e CPF.</p>
+                                            <p><strong>7. RETIRADA DO PR&Ecirc;MIO</strong></p>
+                                            <p>Os participantes contemplados dever&atilde;o retirar seus pr&ecirc;mios
+                                                at&eacute; o dia 10 de abril de 2026, na unidade da Crefaz localizada na
+                                                Av. Advogado Hor&aacute;cio Raccanello Filho, 5840, Sala T&eacute;rreo,
+                                                Zona 7, Maring&aacute;/PR, CEP 87020-025. A retirada poder&aacute; ser
+                                                realizada pelo pr&oacute;prio ganhador, mediante
+                                                apresenta&ccedil;&atilde;o de documento oficial com foto e CPF, ou por
+                                                terceiro, desde que este apresente documento do ganhador, f&iacute;sico
+                                                ou digital, al&eacute;m de documento pr&oacute;prio. Caso o pr&ecirc;mio
+                                                n&atilde;o seja retirado dentro do prazo estipulado, a Crefaz
+                                                poder&aacute; realizar nova apura&ccedil;&atilde;o entre os
+                                                participantes remanescentes, sem que disso decorra qualquer direito de
+                                                reivindica&ccedil;&atilde;o por parte do participante originalmente
+                                                contemplado.&nbsp;</p>
+                                            <p><strong>8. HIP&Oacute;TESES DE INVALIDA&Ccedil;&Atilde;O DA
+                                                    PARTICIPA&Ccedil;&Atilde;O</strong></p>
+                                            <p>Ser&atilde;o consideradas inv&aacute;lidas as
+                                                participa&ccedil;&otilde;es que apresentem inconsist&ecirc;ncias,
+                                                irregularidades ou ind&iacute;cios de utiliza&ccedil;&atilde;o indevida,
+                                                incluindo, mas n&atilde;o se limitando, ao fornecimento de dados
+                                                incompletos, incorretos ou inver&iacute;dicos, &agrave;
+                                                utiliza&ccedil;&atilde;o de dados de terceiros sem
+                                                autoriza&ccedil;&atilde;o, &agrave; realiza&ccedil;&atilde;o de
+                                                m&uacute;ltiplos cadastros por um mesmo participante ou &agrave;
+                                                ado&ccedil;&atilde;o de qualquer conduta que comprometa a regularidade,
+                                                a lisura ou a equidade da presente a&ccedil;&atilde;o. A
+                                                constata&ccedil;&atilde;o de tais situa&ccedil;&otilde;es poder&aacute;
+                                                ensejar a desconsidera&ccedil;&atilde;o da participa&ccedil;&atilde;o,
+                                                sem que disso decorra qualquer direito de indeniza&ccedil;&atilde;o ou
+                                                compensa&ccedil;&atilde;o.</p>
+                                            <p><strong>9. TRATAMENTO DE DADOS PESSOAIS</strong></p>
+                                            <p>Os dados pessoais fornecidos pelos participantes ser&atilde;o
+                                                utilizados exclusivamente para viabilizar a participa&ccedil;&atilde;o
+                                                na a&ccedil;&atilde;o, permitir a identifica&ccedil;&atilde;o dos
+                                                participantes e possibilitar a comunica&ccedil;&atilde;o com os
+                                                contemplados. O tratamento dessas informa&ccedil;&otilde;es
+                                                observar&aacute; as disposi&ccedil;&otilde;es da Lei n&ordm; 13.709/2018
+                                                (Lei Geral de Prote&ccedil;&atilde;o de Dados &ndash; LGPD), sendo
+                                                realizado de forma adequada, proporcional e limitada &agrave;s
+                                                finalidades aqui descritas. O participante poder&aacute;, a qualquer
+                                                tempo, solicitar a atualiza&ccedil;&atilde;o ou exclus&atilde;o de seus
+                                                dados pessoais, ciente de que tal solicita&ccedil;&atilde;o
+                                                poder&aacute; inviabilizar sua perman&ecirc;ncia na presente
+                                                a&ccedil;&atilde;o.</p>
+                                            <p><strong>10. LIMITA&Ccedil;&Atilde;O DE RESPONSABILIDADE</strong>
+                                            </p>
+                                            <p>A Crefaz n&atilde;o se responsabiliza por eventuais falhas
+                                                t&eacute;cnicas, operacionais ou de conex&atilde;o que impe&ccedil;am ou
+                                                dificultem a realiza&ccedil;&atilde;o do cadastro, bem como por
+                                                informa&ccedil;&otilde;es incorretas, incompletas ou desatualizadas
+                                                fornecidas pelos participantes. Da mesma forma, n&atilde;o ser&aacute;
+                                                respons&aacute;vel por eventual impossibilidade de contato com o
+                                                participante contemplado decorrente de dados incorretos ou
+                                                desatualizados, hip&oacute;tese em que poder&aacute; ser realizada nova
+                                                apura&ccedil;&atilde;o, nos termos deste regulamento.</p>
+                                            <p><strong>11. DISPOSI&Ccedil;&Otilde;ES FINAIS</strong></p>
+                                            <p>A presente a&ccedil;&atilde;o possui car&aacute;ter pontual e restrito
+                                                ao evento &ldquo;Paix&atilde;o de Cristo&rdquo;, n&atilde;o gerando
+                                                qualquer expectativa de direito em rela&ccedil;&atilde;o a futuras
+                                                a&ccedil;&otilde;es ou campanhas. A Crefaz poder&aacute; promover
+                                                ajustes operacionais necess&aacute;rios &agrave; execu&ccedil;&atilde;o
+                                                da a&ccedil;&atilde;o, desde que preservados os princ&iacute;pios de
+                                                transpar&ecirc;ncia, boa-f&eacute; e isonomia entre os participantes. Os
+                                                casos omissos ou situa&ccedil;&otilde;es n&atilde;o previstas neste
+                                                regulamento ser&atilde;o solucionados com base em crit&eacute;rios de
+                                                razoabilidade e equidade, observando-se as normas aplic&aacute;veis e a
+                                                finalidade da a&ccedil;&atilde;o.</p>
+                                        </div>
+
+                                        <div class="modal-actions">
+                                            <!-- <button type="button" class="btn btn-primary" id="rejectLgpd">Eu não aceito</button> -->
+                                            <button type="button" class="btn btn-secondary"
+                                                id="acceptLgpd">Concordo</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <!-- Script Modal -->
+                                <script>
+                                    const form = document.querySelector("form");
+                                    const checkbox = document.getElementById("lgpd");
+                                    const error = document.getElementById("lgpdError");
+                                    const mark = document.querySelector(".check-mark");
+
+                                    const openRegulamento = document.getElementById("openRegulamento");
+                                    const modal = document.getElementById("regulamentoModal");
+                                    const closeModal = document.getElementById("closeModal");
+                                    const acceptLgpd = document.getElementById("acceptLgpd");
+                                    const rejectLgpd = document.getElementById("rejectLgpd");
+
+                                    function showError() {
+                                        if (error) error.style.display = "block";
+                                        if (mark) mark.classList.add("error");
+                                    }
+
+                                    function hideError() {
+                                        if (error) error.style.display = "none";
+                                        if (mark) mark.classList.remove("error");
+                                    }
+
+                                    function openModal(event) {
+                                        event.preventDefault();
+                                        modal.classList.add("show");
+                                        modal.setAttribute("aria-hidden", "false");
+                                    }
+
+                                    function hideModal() {
+                                        modal.classList.remove("show");
+                                        modal.setAttribute("aria-hidden", "true");
+                                    }
+
+                                    if (openRegulamento) {
+                                        openRegulamento.addEventListener("click", openModal);
+                                    }
+
+                                    if (closeModal) {
+                                        closeModal.addEventListener("click", hideModal);
+                                    }
+
+                                    if (rejectLgpd) {
+                                        rejectLgpd.addEventListener("click", function () {
+                                            checkbox.checked = false;
+                                            showError();
+                                            hideModal();
+                                        });
+                                    }
+
+                                    if (acceptLgpd) {
+                                        acceptLgpd.addEventListener("click", function () {
+                                            checkbox.checked = true;
+                                            hideError();
+                                            hideModal();
+                                        });
+                                    }
+
+                                    if (checkbox) {
+                                        checkbox.addEventListener("change", function () {
+                                            if (checkbox.checked) {
+                                                hideError();
+                                            }
+                                        });
+                                    }
+
+                                    if (modal) {
+                                        modal.addEventListener("click", function (event) {
+                                            if (event.target === modal) {
+                                                hideModal();
+                                            }
+                                        });
+                                    }
+
+                                    document.addEventListener("keydown", function (event) {
+                                        if (event.key === "Escape" && modal.classList.contains("show")) {
+                                            hideModal();
+                                        }
+                                    });
+
+                                    if (form) {
+                                        form.addEventListener("submit", function (event) {
+                                            if (!checkbox.checked) {
+                                                event.preventDefault();
+                                                showError();
+                                            }
+                                        });
+                                    }
+                                </script>
+                            </div>
+
+                            <button class="form-button" type="submit">Enviar</button>
+                        </form>
+                        <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
+
+                        <p id="successMsg">
+                            Enviado com <strong>sucesso!</strong>
+                        </p>
+
+                    </div>
+                    <script>
+
+                        /* === UTILIDADES === */
+                        const $ = (id) => document.getElementById(id);
+                        const soDigitos = (v) => (v || "").toString().replace(/\D/g, "");
+
+                        const normalizeText = (s) => (s || "")
+                            .toString()
+                            .normalize("NFD")
+                            .replace(/[\u0300-\u036f]/g, "")
+                            .toLowerCase()
+                            .trim();
+
+                        // Máscara de CPF
+                        document.getElementById('cpf').addEventListener('input', function (e) {
+                            let value = e.target.value.replace(/\D/g, '');
+                            value = value.replace(/(\d{3})(\d)/, '$1.$2');
+                            value = value.replace(/(\d{3})(\d)/, '$1.$2');
+                            value = value.replace(/(\d{3})(\d{1,2})$/, '$1-$2');
+                            e.target.value = value;
+                        });
+
+                        // Validação de CPF
+                        function validarCPF(cpf) {
+                            cpf = cpf.replace(/\D/g, '');
+                            if (cpf.length !== 11 || /^(\d)\1{10}$/.test(cpf)) return false;
+
+                            let soma = 0, resto;
+                            for (let i = 1; i <= 9; i++) soma += parseInt(cpf.substring(i - 1, i)) * (11 - i);
+                            resto = (soma * 10) % 11;
+                            if (resto === 10 || resto === 11) resto = 0;
+                            if (resto !== parseInt(cpf.substring(9, 10))) return false;
+
+                            soma = 0;
+                            for (let i = 1; i <= 10; i++) soma += parseInt(cpf.substring(i - 1, i)) * (12 - i);
+                            resto = (soma * 10) % 11;
+                            if (resto === 10 || resto === 11) resto = 0;
+                            if (resto !== parseInt(cpf.substring(10, 11))) return false;
+
+                            return true;
+                        }
+
+                        // Antes de enviar → limpa máscara (para mandar só números)
+                        document.getElementById('form-simulacao').addEventListener('submit', function (e) {
+                            let cpfInput = document.getElementById('cpf');
+                            let telInput = document.getElementById('celular');
+
+                            // Valida CPF
+                            if (!validarCPF(cpfInput.value)) {
+                                e.preventDefault();
+                                alert('CPF inválido. Verifique e tente novamente.');
+                                return false;
+                            }
+
+                            // Remove a máscara (mantém só números)
+                            cpfInput.value = cpfInput.value.replace(/\D/g, '');
+                            telInput.value = telInput.value.replace(/\D/g, '');
+                        });
+
+
+                        // Máscara de celular
+                        const telInput = document.getElementById('celular');
+
+                        telInput.addEventListener('input', function (e) {
+                            let input = e.target;
+                            let value = input.value;
+                            let digits = value.replace(/\D/g, '');
+
+                            let formatted = '';
+                            if (digits.length <= 10) {
+                                formatted = digits.replace(/(\d{0,2})(\d{0,4})(\d{0,4})/, function (_, p1, p2, p3) {
+                                    return `${p1 ? '(' + p1 : ''}${p1 && p2 ? ') ' + p2 : p2}${p3 ? '-' + p3 : ''}`;
+                                });
+                            } else {
+                                formatted = digits.replace(/(\d{0,2})(\d{0,5})(\d{0,4})/, function (_, p1, p2, p3) {
+                                    return `${p1 ? '(' + p1 : ''}${p1 && p2 ? ') ' + p2 : p2}${p3 ? '-' + p3 : ''}`;
+                                });
+                            }
+
+                            // Evita flicker se o valor não mudou
+                            if (formatted !== value) {
+                                input.value = formatted;
+                            }
+                        });
+
+                        (function () {
+                            const form = document.getElementById('form-simulacao');
+                            const msg = document.getElementById('successMsg');
+                            if (!form || !msg) return;
+
+                            const btn = form.querySelector('button[type="submit"], input[type="submit"]');
+
+                            form.addEventListener('submit', function () {
+                                if (typeof form.checkValidity === 'function' && !form.checkValidity()) return;
+
+                                msg.style.display = 'block';
+
+                                if (btn) {
+                                    btn.disabled = true;
+                                    btn.style.opacity = '0.85';
+                                    btn.textContent = 'Enviado!';
+                                }
+                            });
+                        })();
+
+                        /* === LGPD MODAL === */
+                        function setupLGPD() {
+                            const lgpdLink = $("lgpdLink");
+                            const modal = $("lgpdModal");
+                            const accept = $("acceptLgpd");
+                            const reject = $("rejectLgpd");
+                            const checkbox = $("lgpdConsent");
+                            const hidden = $("hasLGPDConsent");
+
+                            if (lgpdLink && modal) {
+                                lgpdLink.addEventListener("click", (e) => {
+                                    e.preventDefault();
+                                    modal.style.display = "flex";
+                                });
+                            }
+
+                            if (accept && modal && checkbox) {
+                                accept.addEventListener("click", () => {
+                                    checkbox.checked = true;
+                                    modal.style.display = "none";
+                                    if (hidden) hidden.value = "true";
+                                    const span = document.querySelector(".lgpdTextSpan");
+                                    if (span) span.style.color = "#EF6B22";
+                                    const err = $("lgpdConsentError");
+                                    if (err) { err.style.display = "none"; err.innerHTML = ""; }
+                                    checkbox.classList.remove("error-input");
+                                });
+                            }
+
+                            if (reject && modal && checkbox) {
+                                reject.addEventListener("click", () => {
+                                    checkbox.checked = false;
+                                    modal.style.display = "none";
+                                    if (hidden) hidden.value = "false";
+                                    const span = document.querySelector(".lgpdTextSpan");
+                                    if (span) span.style.color = "#163056";
+                                });
+                            }
+
+                            if (checkbox) {
+                                checkbox.addEventListener("change", function () {
+                                    if (hidden) hidden.value = this.checked ? "true" : "false";
+                                    const span = document.querySelector(".lgpdTextSpan");
+                                    if (span) span.style.color = this.checked ? "#EF6B22" : "#163056";
+                                    if (this.checked) {
+                                        const err = $("lgpdConsentError");
+                                        if (err) { err.style.display = "none"; err.innerHTML = ""; }
+                                        this.classList.remove("error-input");
+                                    }
+                                });
+                            }
+                        }
+                        /*FIM DO LGPD MODAL*/
+
+                    </script>
+
+                </div>
+
+                <div class="letter-front">
+                    <svg id="letter" data-name="letter" xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 2002.14 1018.67">
+                        <path class="back"
+                            d="M1985.77,1009.27c-3.3,2.63-6.99,4.78-10.97,6.37-4.94,1.96-10.31,3.04-15.94,3.04H43.3c-4.55,0-8.94-.7-13.06-2.01-5.09-1.61-9.78-4.13-13.87-7.39-.01,0-.01-.01-.01-.01L998.9,443.92l.98-.57,985.89,565.92Z" />
+                        <path class="front"
+                            d="M1974.8,1015.64c-4.94,1.96-10.31,3.04-15.94,3.04H43.3c-4.55,0-8.94-.7-13.06-2.01l829.22-477.12h0s14.91-8.57,14.91-8.57h0s64.5-37.12,64.5-37.12l4.68-2.69,24.18-13.9,6.38-3.67,27.18-15.64.98-.57,972.54,558.26ZM998.9,443.92L486.16,212.86l-5.73-2.57-10.5-4.74h-.01l-4.58-2.08s0-.01-.02-.01l-55.69-25.09-9.73-4.38-63.06-28.42-11.36-5.11h0s-53.24-24-53.24-24l-14.8-6.67-19.83-8.93-55.76-25.13-49.88-22.48-21.07-9.5L13.8,0C2.83,7.85,0,26.99,0,41.49v933.88c0,13.72,6.39,25.96,16.36,33.89,0,0,0,.01.01.01l249.14-143.1,12.98-7.45,35.16-20.2,29.06-16.69,18.08-10.38,10.33-5.94,89.53-51.43,12.59-7.23,406.96-233.75,11.44-6.58,44.06-25.3,4.17-2.4,15.67-9.01,5.78-3.31,38.55-22.15-.98-.44ZM1986.12,5.2l-300.56,133.52-15.53,6.91h-.01l-91.51,40.65-5.81,2.59-38.74,17.21-12.33,5.48-27.74,12.32-17.47,7.76-150.85,67.03h-.01l-6.46,2.87-34.41,15.28-2.41,1.07-13.11,5.82-3.31,1.46h0s-110.51,49.1-110.51,49.1l-6.27,2.79-4.77,2.13h-.01l-2.83,1.26h-.01l-2.76,1.23-1.77.78-137.03,60.89,985.89,565.92c9.98-7.93,16.37-20.17,16.37-33.9V41.49c0-14.53-3.85-29.43-16.02-36.3Z" />
+                    </svg>
+                </div>
+
+
+            </div>
+
+
+            <!-- Sessao 2 -->
+            <div class="secundary-content">
+                <div class="bright"></div>
+                <div class="hamper">
+                    <!-- <img src="assets/Cesta de natal.png" alt="Cesta de Natal Crefaz" title="Cesta de Natal Crefaz"> -->
+                    <img src="https://image.parceiros.crefaz.com.br/lib/fe3711737164057b751772/m/1/2adddd38-ba1e-4b79-8b5f-9972c8a0851c.png" alt="Cesta de Natal Crefaz" title="Cesta de Natal Crefaz">
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- rodapé -->
+    <section id="rodape">
+        <style>
+            #rodape {
+                font-family: 'Anteb', sans-serif;
+                background: var(--azul-crefaz);
+                color: #fff;
+            }
+
+            .footer-container {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 40px;
+                max-width: 1000px;
+                margin: 0 auto;
+                padding: 40px 0px;
+            }
+
+            .footer-container a {
+                color: var(--text-footer);
+                text-decoration: none;
+            }
+
+            .legal-tag {
+                font-size: 12px;
+                line-height: 1.6;
+                color: #b6cceb;
+                font-weight: 400;
+            }
+
+            .legal-tag p {
+                margin: 0;
+                padding: 0;
+            }
+
+            .footer-section {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 20px;
+            }
+
+            .logo-footer {
+                width: 120px;
+                fill: #fff;
+            }
+
+            .footer-title {
+                font-size: 16px;
+                font-weight: 400;
+                color: #778fb3;
+            }
+
+            .footer-text {
+                font-size: 14px;
+                color: #ffffff;
+                line-height: 1.5;
+            }
+
+            .security-icons {
+                display: flex;
+                align-items: center;
+                gap: 20px;
+            }
+
+            .security-icons img {
+                width: 110px;
+            }
+
+            .security-imgs {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 15px;
+                align-items: center;
+                justify-content: center;
+            }
+
+            /*---------------------------------------------*/
+            /*----------------REDES SOCIAIS----------------*/
+            /*---------------------------------------------*/
+
+            .crefazoficial {
+                display: flex;
+                gap: 8px;
+                align-items: center;
+                justify-content: end;
+            }
+
+            .crefazoficial p {
+                font-size: 20px;
+                margin: 0;
+                padding: 0;
+                font-weight: 300;
+            }
+
+            .social-icons {
+                display: flex;
+                gap: 6px;
+                align-items: center;
+                justify-content: end;
+            }
+
+            .icon-social {
+                background: var(--azul-crefaz);
+                width: 22px;
+                fill: #ffffff;
+                padding: 2px;
+                transition: all 0.2s ease;
+            }
+
+            .icon-social:hover {
+                fill: var(--laranja-crefaz);
+                transform: translatey(-1px);
+            }
+
+            .privacity {
+                display: flex;
+                gap: 20px;
+                align-items: center;
+                justify-content: end;
+            }
+
+            .footer-section a {
+                font-size: 18px;
+                height: 22px;
+                color: #fff;
+                text-decoration: none;
+                transition: all 0.3s ease;
+                font-weight: 300;
+            }
+
+            .footer-section a:hover,
+            .footer-container a:hover {
+                color: #fff;
+                text-decoration: underline;
+            }
+
+            .content-enterprise {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            #msg-footer {
+                color: var(--text-footer);
+                padding: 18px 40px;
+                text-align: center;
+                border-top: 1px solid #657a992e;
+                line-height: 1.5;
+                text-transform: uppercase;
+            }
+
+            #msg-footer p {
+                margin: 0;
+                padding: 0;
+                font-family: 'Anteb', sans-serif;
+                font-size: 12px;
+            }
+
+            @media (max-width: 768px) {
+                .footer-container {
+                    grid-template-columns: 1fr;
+                    align-items: center;
+                    justify-content: center;
+                }
+
+                .logo-footer {
+                    padding: 0;
+                    width: 110px;
+                }
+
+                .social-icons {
+                    justify-content: center;
+                }
+
+                .footer-section {
+                    justify-content: center;
+                    flex-wrap: wrap;
+                    gap: 30px;
+                }
+
+                .content-enterprise {
+                    flex-direction: column;
+                    gap: 40px;
+                }
+
+                .privacity {
+                    flex-direction: column;
+                    gap: 10px;
+                }
+
+                .security-icons {
+                    flex-direction: column;
+                    gap: 10px;
+                }
+
+                #msg-footer p {
+                    font-size: 10px;
+                }
+            }
+        </style>
+
+        <div class="footer-container">
+
+            <div hidden class="legal-tag">
+                <p>As informações adicionais relativas ao Empréstimos Pessoal com Débito na Fatura de Energia: prazo de
+                    pagamento varia de mínimo 8 a máximo 22 meses, a taxa de juros praticada no produto de crédito
+                    pessoal é de 11,72% a.m. e o custo efetivo total (CET) será a partir de 12,67%a.m. A tarifa de
+                    cadastro (TAC) é de R$35,00. Ao solicitar uma proposta, serão exibidos a taxa de juros utilizada, a
+                    tarifa, o imposto (IOF) e o custo efetivo total (CET). Exemplo: um empréstimo de R$1500,00 em 18
+                    meses com taxa de juros de 11,72%a.m. terá de parcelas de R$ 219,20 e CET de 12,67%a.m.</p>
+            </div>
+
+            <div class="footer-section">
+                <svg class="logo-footer" id="Logo_Crefaz" data-name="Logo_Crefaz" xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 560.59 106.16">
+                    <path
+                        d="M560.59,7.11v21.78l-4.89,4.33-8.16,7.23-45.98,40.76-3.34,2.96c5.01.81,10.13,1.3,15.33,1.47,1.33.05,2.66.07,4,.07s2.67-.02,4-.07c9.71-.31,19.13-1.77,28.14-4.24,3.71-1.01,7.34-2.2,10.9-3.54v21.39c-12.65,4.03-26.07,6.34-39.99,6.63h-6.09c-12.09-.25-23.81-2.03-34.98-5.13-1.63-.45-3.25-.93-4.86-1.44v-21.38h0s5.11-4.54,5.11-4.54l8.1-7.18,46.37-41.11,3.17-2.81c-5.11-.84-10.34-1.37-15.65-1.55-.71-.09-1.42-.16-2.14-.2-.69-.05-1.39-.07-2.09-.07s-1.39.02-2.08.07c-.72.05-1.44.11-2.15.2-9.83.34-19.36,1.84-28.46,4.38-3.46.96-6.86,2.08-10.18,3.33V7.06c10.88-3.45,22.33-5.63,34.17-6.35,2.88-.17,5.78-.27,8.71-.27s5.82.09,8.7.27c10.27.62,20.25,2.34,29.81,5.04,1.52.43,3.02.88,4.52,1.36ZM461.42,34.39c1.75,4.58,2.88,9.47,3.28,14.57v56.92h-20.31v-10.83c-7.6,5.91-16.85,9.79-26.95,10.83-1.81.19-3.64.28-5.51.28s-3.7-.1-5.51-.28c-1.53-.16-3.05-.38-4.54-.68-6.82-1.3-13.17-3.92-18.79-7.58-5.43-3.53-10.17-8.03-13.98-13.26-2.19-3-4.07-6.23-5.59-9.67-2.92-6.56-4.54-13.83-4.54-21.47,0-.1,0-.19,0-.28.03-7.67,1.7-14.95,4.68-21.52,1.55-3.41,3.44-6.64,5.65-9.62.32-.43.64-.86.97-1.28,3.59-4.58,7.93-8.54,12.82-11.72,5.62-3.65,11.97-6.26,18.79-7.57,3.24-.63,6.6-.95,10.03-.95,12.23,0,23.5,4.15,32.46,11.12,2.26,1.76,4.38,3.7,6.33,5.8,1,1.07,1.95,2.18,2.85,3.33,3.27,4.16,5.94,8.83,7.85,13.86ZM443.58,60.56c.46-1.99.73-4.05.81-6.17.02-.39.02-.78.02-1.17s0-.78-.02-1.17c-.07-2.14-.36-4.22-.82-6.23-1.61-6.87-5.39-12.9-10.58-17.33-5.67-4.83-13.02-7.75-21.05-7.75-.62,0-1.23.02-1.84.05-7.17.4-13.72,3.13-18.9,7.44-7.1,5.9-11.66,14.78-11.74,24.71,0,.1,0,.19,0,.28,0,10.04,4.56,19.01,11.71,24.97,5.18,4.31,11.72,7.05,18.89,7.45.62.04,1.25.06,1.88.06,8.05,0,15.43-2.93,21.1-7.79,5.19-4.43,8.96-10.48,10.55-17.36ZM364.05,15.61c-7.76-7.8-17.94-13.2-29.32-14.97-1.13-.18-2.29-.32-3.45-.42-1.57-.14-3.17-.21-4.77-.21s-3.2.07-4.77.21c-6.43.58-12.53,2.3-18.09,4.97-7.47,3.58-13.96,8.86-18.99,15.35-.45.58-.89,1.17-1.32,1.77v83.58h20.31v-29.86h0v-7.75h31.09v-20.31h-31.09v-18.08c5.41-5.36,12.7-8.84,20.79-9.35.69-.05,1.38-.07,2.08-.07s1.4.02,2.09.07c2.1.13,4.16.47,6.13.98,5.72,1.5,10.82,4.5,14.86,8.57l7.39-7.39,2.16-2.16,4.91-4.91ZM275.18,39.94c-.49-1.93-1.08-3.82-1.78-5.66-1.87-4.99-4.49-9.62-7.7-13.76C256.93,9.22,243.69,1.56,228.62.21c-1.57-.14-3.17-.21-4.77-.21s-3.2.07-4.77.21c-15.07,1.34-28.32,9-37.09,20.31-.29.38-.59.76-.86,1.15-2.2,2.99-4.09,6.23-5.62,9.65-2.36,5.26-3.88,10.98-4.4,16.98-.14,1.52-.2,3.07-.2,4.63,0,5.39.81,10.59,2.3,15.49.64,2.1,1.41,4.14,2.3,6.12,1.53,3.42,3.42,6.66,5.62,9.65,9.63,13.15,25.18,21.68,42.72,21.68,8.07,0,15.73-1.81,22.58-5.04l-3.15-9.6-3.31-10.09c-4.75,2.72-10.25,4.28-16.11,4.28-12.36,0-23.11-6.91-28.6-17.07-2.48-4.58-3.88-9.83-3.88-15.41,0-1.6.11-3.17.34-4.7,2.18-15.04,14.66-26.74,30.06-27.71.69-.05,1.38-.07,2.08-.07s1.4.02,2.09.07c15.32.97,27.75,12.57,30.02,27.5l-33.85.11,6.51,20.1,23.93-.08,11.48-.04,9.38-.03h1.18c.21-.71.41-1.43.59-2.15,1.05-4.16,1.61-8.51,1.61-13,0-1.68-.08-3.35-.23-4.99-.25-2.74-.72-5.42-1.38-8.01ZM175.93,15.61C167.39,7.02,155.93,1.35,143.17.21c-1.57-.14-3.17-.21-4.77-.21s-3.2.07-4.77.21c-6.43.58-12.53,2.3-18.09,4.97-7.47,3.58-13.96,8.86-18.99,15.35-.3.38-.59.76-.87,1.16-.15.2-.3.41-.45.61v83.58h20.31v-29.86h0V29.88c5.41-5.36,12.69-8.84,20.79-9.35.69-.05,1.38-.07,2.08-.07s1.4.02,2.09.07c8.19.52,15.56,4.07,20.98,9.55l7.39-7.39,2.16-2.16,4.91-4.91ZM76.07,75.75c-5.89,5.98-14.08,9.68-23.13,9.68s-16.99-3.59-22.86-9.41c-5.94-5.88-9.62-14.05-9.62-23.07s3.7-17.24,9.68-23.13c5.4-5.33,12.66-8.78,20.72-9.29.69-.05,1.38-.07,2.08-.07s1.4.02,2.09.07c8.19.52,15.56,4.07,20.98,9.55l7.39-7.39,2.16-2.16,4.91-4.91C81.94,7.02,70.48,1.35,57.71.21c-1.57-.14-3.17-.21-4.77-.21s-3.2.07-4.77.21c-12.63,1.13-23.99,6.69-32.5,15.13-1.64,1.62-3.17,3.35-4.59,5.18C4.14,29.48,0,40.73,0,52.94c0,14.68,5.97,27.95,15.61,37.54,9.57,9.52,22.77,15.4,37.33,15.4s28-5.99,37.59-15.67l-7.08-7.08-7.39-7.39Z" />
+                </svg>
+
+
+
+                <a href="https://site.crefaz.com.br/" title="Site Crefaz " alt="Site Crefaz" target="_blank">
+                    www.<strong>crefaz</strong>.com.br
+                </a>
+
+                <div class="crefazoficial">
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/crefazoficial/" title="Instagram" alt="Instagram"
+                            target="_blank">
+                            <svg class="icon-social" id="Icone_Instagram" data-name="Icone_Instagram"
+                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+                                <path
+                                    d="M39.29,6.4c-1.41-3.47-3.99-5.57-7.68-6.24-.66-.12-1.35-.15-2.02-.15C23.14,0,16.7,0,10.26,0,6.77,0,3.96,1.4,1.88,4.21.61,5.94.01,7.91,0,10.06c0,6.63-.02,13.25,0,19.88.01,4.44,2.77,8.21,6.97,9.58.72.23,1.49.33,2.24.49h21.56c.96-.23,1.96-.35,2.86-.72,3.44-1.42,5.52-3.99,6.21-7.66.05-.28.1-.56.15-.84V9.22c-.23-.94-.35-1.93-.71-2.82ZM36.65,29.88c0,3.01-1.7,5.46-4.5,6.41-.72.25-1.53.36-2.29.36-6.57.03-13.15.02-19.72.01-3.3,0-5.9-2.06-6.63-5.24-.12-.5-.15-1.03-.15-1.55,0-6.57-.01-13.15,0-19.72,0-3.02,1.71-5.49,4.52-6.43.75-.25,1.58-.35,2.37-.35,3.25-.04,6.51-.02,9.76-.02v.02c3.48,0,6.95-.04,10.43.01,2.97.04,5.74,2.59,6.13,5.54.05.4.09.8.09,1.2,0,6.59.01,13.17,0,19.76ZM20,10c-5.5,0-9.98,4.47-10,9.98-.02,5.5,4.48,10.02,9.99,10.02,5.49,0,9.98-4.47,10-9.98.02-5.5-4.48-10.02-10-10.02ZM20.01,26.66c-3.68,0-6.65-2.95-6.67-6.64-.02-3.69,2.98-6.69,6.67-6.68,3.68,0,6.65,2.98,6.65,6.66,0,3.68-2.96,6.65-6.65,6.66ZM33.34,9.19c-.02,1.37-1.13,2.47-2.5,2.47s-2.48-1.09-2.49-2.47c-.01-1.38,1.11-2.52,2.49-2.52s2.52,1.16,2.5,2.52Z" />
+                            </svg>
+                        </a>
+
+                        <a href="https://www.facebook.com/crefazoficial/" title="Facebook" alt="Facebook"
+                            target="_blank">
+                            <svg class="icon-social" id="Icone_Facebook" data-name="Camada 1"
+                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+                                <path
+                                    d="M39.29,6.4c-1.41-3.47-3.99-5.57-7.68-6.24-.66-.12-1.34-.15-2.02-.15C23.14,0,16.7,0,10.26,0,6.77,0,3.96,1.4,1.88,4.21.61,5.94.01,7.91,0,10.06c0,6.63-.02,13.25,0,19.88.01,4.44,2.77,8.21,6.97,9.58.72.23,1.49.33,2.24.49h21.56c.96-.23,1.96-.35,2.86-.72,3.44-1.42,5.52-3.99,6.21-7.66.05-.28.1-.56.15-.84V9.22c-.23-.94-.35-1.93-.71-2.82ZM36.65,29.88c0,3.01-1.7,5.46-4.5,6.41-.72.25-1.53.36-2.29.36-1.27,0-2.53,0-3.8,0v-10.43c0-.08.01-.16.02-.28h4.46c.22-1.75.45-3.46.67-5.21h-5.12s-.03-.07-.03-.08c0-1.26-.03-2.52.02-3.78.05-1.21.73-1.88,1.94-1.94,1.02-.05,2.04-.04,3.06-.05.1,0,.2,0,.3,0v-4.65c-.08-.02-.14-.03-.21-.04-.83-.05-1.66-.13-2.48-.16-1.02-.04-2.04-.06-3.05.15-1.24.27-2.34.79-3.23,1.73-1.16,1.23-1.65,2.73-1.71,4.38-.06,1.36-.02,2.73-.03,4.09v.37h-4.49v5.22h4.49v.4c0,3.43,0,6.86,0,10.29-3.51,0-7.02.01-10.53,0-3.3,0-5.9-2.06-6.63-5.24-.12-.5-.15-1.03-.15-1.55,0-6.57-.01-13.15,0-19.72,0-3.02,1.71-5.49,4.52-6.43.75-.25,1.58-.35,2.37-.35,3.25-.04,6.51-.02,9.76-.02v.02c3.48,0,6.95-.04,10.43.01,2.97.04,5.74,2.59,6.13,5.54.05.4.09.8.09,1.2,0,6.59.01,13.17,0,19.76Z" />
+                            </svg>
+                        </a>
+
+                        <a href="https://www.linkedin.com/company/crefazoficial/posts/?feedView=all" title="LinkedIn"
+                            alt="LinkedIn" target="_blank">
+                            <svg class="icon-social" id="Camada_1" data-name="Camada 1"
+                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+                                <path
+                                    d="M33.25,22.98c.02,3.25.01,6.49.02,9.74,0,.05,0,.1-.01.17h-5.23v-.35c0-2.75,0-5.51-.01-8.26,0-.62-.05-1.26-.17-1.87-.32-1.73-1.44-2.31-3.04-2.12-1.46.17-2.27,1.03-2.5,2.61-.08.58-.12,1.17-.12,1.75-.01,2.63,0,5.26,0,7.89v.39h-5.22v-16.83h4.99v2.27c.07-.04.1-.04.12-.06,1.11-1.79,2.78-2.57,4.84-2.62,1.15-.03,2.28.12,3.33.62,1.37.65,2.13,1.79,2.55,3.19.34,1.13.46,2.3.47,3.47ZM8.45,32.94h5.19v-16.84h-5.19v16.84ZM11.02,7.69c-1.66.02-3.01,1.39-3.01,3.04,0,1.68,1.39,3.07,3.06,3.06,1.66-.01,3.01-1.4,3-3.07-.01-1.68-1.38-3.04-3.05-3.02ZM40,9.22v21.56c-.05.28-.1.56-.15.84-.69,3.67-2.77,6.24-6.21,7.66-.9.37-1.9.49-2.86.72H9.22c-.75-.16-1.52-.25-2.24-.49C2.78,38.15.02,34.37.01,29.93,0,23.31,0,16.68,0,10.06c0-2.14.6-4.11,1.87-5.84C3.96,1.4,6.77,0,10.26,0c6.44,0,12.89,0,19.33,0,.67,0,1.36.03,2.02.15,3.7.67,6.27,2.77,7.68,6.24.36.89.48,1.88.71,2.82ZM36.65,10.11c0-.4-.04-.81-.09-1.2-.39-2.94-3.16-5.5-6.13-5.54-3.48-.05-6.95-.01-10.43-.01v-.02c-3.25,0-6.51-.02-9.76.02-.79,0-1.63.1-2.37.35-2.81.94-4.52,3.41-4.52,6.43,0,6.57,0,13.15,0,19.72,0,.52.04,1.05.15,1.55.74,3.18,3.33,5.23,6.63,5.24,6.57.01,13.15.02,19.72-.01.77,0,1.57-.12,2.29-.36,2.8-.95,4.49-3.4,4.5-6.41.01-6.59,0-13.17,0-19.76Z" />
+
+                            </svg>
+                        </a>
+                    </div>
+                    <p>@<strong>crefaz</strong>oficial
+                    </p>
+                </div>
+            </div>
+            <div class="content-enterprise">
+                <div class="security-icons">
+                    <div class="footer-title">Autorizado</div>
+                    <div class="security-imgs">
+                        <img src="https://image.parceiros.crefaz.com.br/lib/fe3711737164057b751772/m/1/f56a9041-98d8-42be-ad63-1fd0fa08d88f.png"
+                            alt="Banco Central do Brasil">
+                        <img src="https://image.parceiros.crefaz.com.br/lib/fe3711737164057b751772/m/1/d32ada86-18ed-4f45-88e9-ea85e6a51267.png"
+                            alt="Site Seguro">
+                    </div>
+                </div>
+                <div class="privacity">
+                    <a href="https://site.crefaz.com.br/politica-de-privacidade">Política de Privacidade</a>
+
+                    <a href="https://site.crefaz.com.br/seguranca-cibernetica">Política de Segurança Cibernética</a>
+                </div>
+            </div>
+        </div>
+        <!-- Mensagem de rodapé -->
+        <div id="msg-footer">
+            <p>CREFAZ SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EPP S.A.<span> CNPJ: 18.188.384/0001-83</span>
+                <br>Avenida Duque de Caxias, 882 - 87020-025 - Maringá/PR
+            </p>
+        </div>
+    </section>
+
+</body>
+
+</html>
