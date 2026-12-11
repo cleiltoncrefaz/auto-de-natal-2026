@@ -185,7 +185,7 @@
                 font-family: 'Anteb', sans-serif;
                 text-align: center;
                 border-radius: 20px;
-                padding: 20px 20px 220px;
+                padding: 20px 20px 180px;
                 height: fit-content;
                 border: 3px solid var(--laranja-escuro);
                 background: var(--laranja-suave);
@@ -195,10 +195,11 @@
 
             .letter-front {
                 position: absolute;
-                bottom: -15px;
+                bottom: -10px;
                 width: 100%;
                 left: 0;
-                z-index: 1;
+                z-index: 2;
+                pointer-events: none;
             }
 
             .letter-back {
@@ -207,6 +208,7 @@
                 z-index: -1;
                 width: 100%;
                 left: 0;
+                pointer-events: none;
             }
 
             .back {
@@ -400,7 +402,7 @@
                 }
 
                 .form-box {
-                    padding: 20px 20px 160px;
+                    padding: 20px 20px 130px;
                 }
 
                 .form-group label,
@@ -412,13 +414,12 @@
                     z-index: 0;
                 }
 
-                .secundary-content {
-                    margin: -40px 0 0 0;
+                .form-button {
+                    width: 130px;
                 }
 
-
-                .linha-pascoa-2 svg {
-                    display: none;
+                .secundary-content {
+                    margin: -40px 0 0 0;
                 }
 
                 .selo {
