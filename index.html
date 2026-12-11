@@ -218,7 +218,7 @@
             }
 
             h1 {
-                font-size: 28px;
+                font-size: 26px;
                 color: var(--azul-crefaz);
                 font-weight: 600;
                 line-height: 1.2;
@@ -369,18 +369,6 @@
                 letter-spacing: -0.2px;
             }
 
-            @media (max-width: 767px) {
-
-                .form-box {
-                    padding: 20px;
-                }
-
-                .form-group label,
-                .form-group input {
-                    font-size: 18px;
-                }
-
-            }
 
             /* FIM FORMULARIO */
 
@@ -395,25 +383,39 @@
                 }
 
                 h1 {
-                    font-size: 33px;
-                    line-height: 1.1;
-                    text-align: center;
-                    margin: 0 0 15px 0;
+                    font-size: 25px;
+                    line-height: 1.2;
+                    padding: 0 0 20px 0;
+                    margin: 0;
                 }
 
                 #hero .container {
                     grid-template-columns: 1fr;
-                    padding: 0 30px;
+                    padding: 0 20px;
+                    gap: 0;
+                }
+
+                .form-container {
+                    padding: 0 15px;
                 }
 
                 .form-box {
-                    padding: 20px;
+                    padding: 20px 20px 160px;
                 }
 
                 .form-group label,
                 .form-group input {
-                    font-size: 18px;
+                    font-size: 16px;
                 }
+
+                .form-container {
+                    z-index: 0;
+                }
+
+                .secundary-content {
+                    margin: -40px 0 0 0;
+                }
+
 
                 .linha-pascoa-2 svg {
                     display: none;
@@ -485,6 +487,7 @@
                                         cursor: pointer;
                                         font-size: 14px;
                                         color: var(--laranja-escuro);
+                                        text-align: left;
                                     }
 
                                     .check-custom input {
@@ -495,7 +498,7 @@
                                     .check-mark {
                                         width: 18px;
                                         height: 18px;
-                                        border: 2px solid #E4EBF3;
+                                        border: 2px solid var(--laranja-escuro);
                                         border-radius: 6px;
                                         background: #fff;
                                         position: relative;
@@ -1147,7 +1150,8 @@
                 <div class="bright"></div>
                 <div class="hamper">
                     <!-- <img src="assets/Cesta de natal.png" alt="Cesta de Natal Crefaz" title="Cesta de Natal Crefaz"> -->
-                    <img src="https://image.parceiros.crefaz.com.br/lib/fe3711737164057b751772/m/1/2adddd38-ba1e-4b79-8b5f-9972c8a0851c.png" alt="Cesta de Natal Crefaz" title="Cesta de Natal Crefaz">
+                    <img src="https://image.parceiros.crefaz.com.br/lib/fe3711737164057b751772/m/1/2adddd38-ba1e-4b79-8b5f-9972c8a0851c.png"
+                        alt="Cesta de Natal Crefaz" title="Cesta de Natal Crefaz">
                 </div>
             </div>
         </div>
